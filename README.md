@@ -1,7 +1,8 @@
 # Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
-
+ # Name : Sujith SK
+ # Reference Number : 26013061
 To sketch the given drawing with dimensions using fusion 360 tool.
 
 ## REQUIREMENTS
